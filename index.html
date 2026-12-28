@@ -30,7 +30,7 @@
   .tablas { position: absolute; left: 50%; top: 0; width: 2400px; height: 1500px; margin-left: -1200px; transform-origin: 50% 0; transform: rotateX(58deg);
     background: repeating-linear-gradient(90deg, #5a2a0a59 0 1px, #0000 1px 24px), repeating-linear-gradient(0deg, #5a2a0a40 0 2px, #0000 2px 210px), repeating-linear-gradient(90deg, #d98d45 0 24px, #d18238 24px 48px, #dd954f 48px 72px, #cb7c34 72px 96px, #d68a41 96px 120px); }
   .tablas i { position: absolute; left: 50%; top: 60px; width: 620px; height: 620px; margin-left: -310px; border: 12px solid #fff; border-radius: 50%; opacity: .85; }
-  .piso::after { content: ""; position: absolute; inset: 0; background: radial-gradient(34% 300px at 14% 40px, #fff6dc99, #fff0 70%), radial-gradient(34% 300px at 86% 40px, #fff6dc99, #fff0 70%), radial-gradient(70% 420px at 50% 120px, #ffe3a873, #fff0 72%), linear-gradient(#5b2608a6, #0000 70px, #0000 40%, #2c0f02cc 100%); }
+  .piso::after { content: ""; position: absolute; inset: 0; background: radial-gradient(34% 300px at 14% 40px, #fff6dc99, #fff0 70%), radial-gradient(34% 300px at 86% 40px, #fff6dc99, #fff0 70%), radial-gradient(70% 420px at 50% 120px, #ffe3a873, #fff0 72%), linear-gradient(#5b2608a6, #0000 70px, #0000 40%, #2c0f02d9 84%, #1c0801f2 100%); }
   .led { position: absolute; top: 388px; left: 0; right: 0; height: 9px; background: linear-gradient(90deg, #ff7a1a, #ffe2a8 50%, #ff7a1a); box-shadow: 0 0 18px 4px #ff8a2bb3, 0 0 60px 14px #ff7a1a59; }
   .haz { position: absolute; top: -30px; left: 50%; width: 460px; height: 760px; transform-origin: 50% 0; background: conic-gradient(from 180deg at 50% 0, #fff8, #dbe8ff4d 7deg, #dbe8ff00 17deg 343deg, #dbe8ff4d 353deg, #fff8); -webkit-mask: linear-gradient(#000, #0008 45%, #0000 92%); mask: linear-gradient(#000, #0008 45%, #0000 92%); }
   .haz.a { margin-left: -420px; transform: rotate(-27deg); } .haz.b { margin-left: -40px; transform: rotate(27deg); }
@@ -38,9 +38,9 @@
   .foco.a { margin-left: -228px; } .foco.b { margin-left: 152px; }
   main { position: relative; width: 100%; max-width: 440px; margin: 0 auto; padding: 14px 16px calc(24px + env(safe-area-inset-bottom)); container-type: inline-size; }
   h1 { margin: 0; font: 400 13.4cqw/1.2 Anton, Impact, sans-serif; letter-spacing: 0; text-align: center; text-transform: uppercase; white-space: nowrap; filter: drop-shadow(0 2px 0 #ff9a3d) drop-shadow(0 2px 0 #d9600c) drop-shadow(0 2px 0 #8f3902) drop-shadow(0 9px 8px #0009); }
-  .perrito { position: relative; display: block; width: 176px; height: 168px; margin: 8px auto 0; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .perrito { position: relative; display: block; width: 168px; height: 178px; margin: 6px auto 0; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .perrito::before { content: ""; position: absolute; inset: -46px -70px -10px; background: radial-gradient(closest-side, #fffbe8e6, #ffeab870 42%, #fff0); }
-  .perrito img { position: absolute; left: 0; top: 0; width: 176px; height: 176px; filter: drop-shadow(0 -1px 1px #fff9) drop-shadow(0 12px 12px #0007); transition: transform 160ms var(--entra); }
+  .perrito img { position: absolute; left: 0; top: 0; width: 168px; height: 168px; filter: drop-shadow(0 -1px 1px #fff9) drop-shadow(0 12px 12px #0007); transition: transform 160ms var(--entra); }
   .perrito:active img { transform: translateY(6px) scale(.97); }
   a { color: inherit; text-decoration: none; }
   /* Material de las piezas: cara con luz arriba, filo brillante, canto con grosor, sombra de contacto y sombra amplia */
@@ -48,7 +48,8 @@
     background: radial-gradient(130% 120% at var(--lx) var(--ly), var(--luz) 0, #fff0 46%), linear-gradient(160deg, var(--c1), var(--c2) 55%, var(--c3));
     box-shadow: inset 0 2px 1px #ffffffb3, inset 2px 0 2px #ffffff40, inset 0 -12px 18px var(--dentro), 0 9px 0 var(--canto), 0 10px 1px #0006, 0 16px 10px #0008, 0 30px 34px #0007; }
   .grupo::before, .pieza::before { content: ""; position: absolute; inset: 3px 5px auto; height: 60%; border-radius: 20px; background: linear-gradient(#ffffff57, #ffffff14 35%, #fff0); pointer-events: none; }
-  .grupo { --luz: #8dffb6; --c1: #25c767; --c2: #0f9d47; --c3: #046b2d; --canto: #04552a; --dentro: #00441f80; padding: 16px 16px 10px; }
+  .grupo { --luz: #2ba95c; --c1: #0f843f; --c2: #0a7a37; --c3: #045a26; --canto: #04552a; --dentro: #00441f80; padding: 16px 16px 10px; }
+  .grupo::before { background: linear-gradient(#ffffff1f, #ffffff08 35%, #fff0); }
   .brillo { position: absolute; inset: 0; border-radius: 24px; overflow: hidden; pointer-events: none; }
   .brillo::after { content: ""; position: absolute; inset: -20% auto -20% 0; width: 46%; background: linear-gradient(90deg, #fff0, #ffffff8c, #fff0); transform: translateX(-160%) skewX(-22deg); }
   .grupo div { position: relative; display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 16px; align-items: center; }
@@ -57,6 +58,7 @@
   .grupo strong { font: 400 28px/34px Anton, Impact, sans-serif; letter-spacing: .2px; text-wrap: balance; text-shadow: 0 2px 0 #045c2a, 0 5px 8px #0006; }
   .entrar { position: relative; display: flex; align-items: center; justify-content: center; height: 54px; margin-top: 14px; border-radius: 16px; background: radial-gradient(90% 120% at 30% -20%, #fffbe0, #fff0 60%), linear-gradient(#ffe06a, #ffb800 60%, #f29a00); color: #2a1600; font: 400 25px/1 Anton, Impact, sans-serif; letter-spacing: .3px; box-shadow: inset 0 2px 1px #fffc, inset 0 -5px 8px #b86a0066, 0 6px 0 #a35c00, 0 10px 10px #0007; transition: transform 120ms var(--entra), box-shadow 120ms var(--entra); }
   .entrar:active { transform: translateY(5px); box-shadow: inset 0 2px 1px #fffc, inset 0 -5px 8px #b86a0066, 0 1px 0 #a35c00, 0 3px 4px #0007; }
+  .onda { position: absolute; inset: 0; border-radius: 16px; border: 3px solid #fff3b0; opacity: 0; pointer-events: none; }
   .copiar { position: relative; display: block; width: 100%; min-height: 44px; margin: 8px 0 0; padding: 0; border: 0; background: none; color: #fff; font: inherit; text-decoration: underline; text-underline-offset: 4px; text-shadow: 0 1px 2px #003d1c; cursor: pointer; }
   .enlace { position: relative; margin: 16px 0 8px; text-shadow: 0 1px 2px #003d1c; } .enlace b { display: block; margin-top: 4px; font-weight: 400; overflow-wrap: anywhere; -webkit-user-select: all; user-select: all; }
   ul { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 14px; margin: 30px 0 0; padding: 0; list-style: none; perspective: 900px; }
@@ -66,32 +68,42 @@
   .pieza:active { transform: translateY(6px); }
   .pieza svg { width: 54px; height: 54px; }
   .pieza strong { position: relative; margin-top: 8px; font: 400 24px/28px Anton, Impact, sans-serif; letter-spacing: .2px; text-shadow: 0 2px 0 var(--canto), 0 4px 6px #0006; }
-  .pieza small { position: relative; font-size: 16px; line-height: 21px; text-shadow: 0 1px 3px #000a; }
+  .pieza small { position: relative; font-size: 18px; line-height: 23px; text-shadow: 0 1px 3px #000a; }
   .facebook { --luz: #b9dcff; --c1: #4aa0ff; --c2: #1570ee; --c3: #0745ad; --canto: #052f7a; --dentro: #00205c80; --charco: #1877f2b3; }
   .instagram { --luz: #ffd98a; --c1: #ff8a3c; --c2: #dd2a7b; --c3: #6a27b8; --canto: #46157e; --dentro: #2c065980; --charco: #d62976b3; }
   .tiktok { --luz: #7ff6f2; --c1: #4a4f5c; --c2: #1b1c22; --c3: #3a0a18; --canto: #050507; --dentro: #fe2c5559; --charco: #000000b3; }
   .youtube { --luz: #ffc2b0; --c1: #ff5a48; --c2: #ee1010; --c3: #a00000; --canto: #6b0000; --dentro: #4d000080; --charco: #ff1a1ab3; }
-  footer { position: relative; margin-top: 34px; text-align: center; text-shadow: 0 2px 4px #000c; }
+  footer { position: relative; width: fit-content; margin: 34px auto 0; padding: 2px 14px; border-radius: 12px; background: #1c0801d9; text-align: center; text-shadow: 0 2px 4px #000c; }
   :focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-  @media (max-width: 350px) { .pieza small { font-size: 15px; letter-spacing: 0; } }
+  @media (max-width: 350px) { .pieza small { font-size: 15.5px; letter-spacing: 0; } }
   @media (hover: hover) { .pieza:hover { transform: translateY(-4px); } .entrar:hover { filter: brightness(1.06); } }
   @media (prefers-reduced-motion: no-preference) {
     .haz, .foco { animation: prende 620ms backwards; } .haz.b, .foco.b { animation-delay: 240ms; }
     .haz.a { --giro: -27deg; } .haz.b { --giro: 27deg; }
     h1 span { animation: escribe 1ms calc(350ms + var(--i) * 38ms) backwards; }
-    .perrito { animation: asoma 620ms 700ms var(--entra) backwards; }
+    .perrito { animation: asoma 520ms 1150ms cubic-bezier(.34, 1.45, .64, 1) backwards; }
     li a { animation: parate 720ms calc(850ms + var(--n) * 130ms) backwards; }
     li::before { animation: aparece 400ms calc(1150ms + var(--n) * 130ms) backwards; }
-    .grupo { animation: levanta 900ms 2050ms; }
-    .brillo::after { animation: cruza 800ms 2150ms var(--mueve); }
+    .grupo { animation: sube 560ms 450ms var(--entra) backwards, levanta 900ms 2400ms; }
+    .grupo div svg { animation: brota 480ms 700ms cubic-bezier(.34, 1.45, .64, 1) backwards; }
+    .grupo strong { animation: entra 460ms 820ms var(--entra) backwards; }
+    .entrar { animation: entra 460ms 960ms var(--entra) backwards, late 700ms 2750ms var(--mueve); }
+    .copiar { animation: aparece 400ms 1100ms backwards; }
+    .onda { animation: onda 520ms var(--entra); }
+    .brillo::after { animation: cruza 800ms 2500ms var(--mueve); }
   }
   li { --n: 0; } li:nth-child(2) { --n: 1; } li:nth-child(3) { --n: 2; } li:nth-child(4) { --n: 3; }
   @keyframes prende { 0% { opacity: 0; } 18% { opacity: 1; } 30% { opacity: .25; } 55% { opacity: 1; } 68% { opacity: .6; } }
   @keyframes escribe { from { opacity: 0; } }
-  @keyframes asoma { from { transform: translateY(170px); } }
+  @keyframes asoma { from { opacity: 0; transform: translateY(-18px) scale(.8); } }
   @keyframes aparece { from { opacity: 0; } }
   @keyframes parate { 0% { opacity: 0; transform: rotateX(-88deg); animation-timing-function: cubic-bezier(.22, 1, .36, 1); } 12% { opacity: 1; } 62% { transform: rotateX(11deg); animation-timing-function: ease-in-out; } 82% { transform: rotateX(-4deg); } 100% { transform: rotateX(0); } }
   @keyframes levanta { 0% { animation-timing-function: cubic-bezier(.22, 1, .36, 1); } 45%, 60% { transform: translateY(-7px) scale(1.02); animation-timing-function: cubic-bezier(.4, 0, .2, 1); } }
+  @keyframes sube { from { opacity: 0; transform: translateY(22px) scale(.96); } }
+  @keyframes brota { from { opacity: 0; transform: scale(.4) rotate(-14deg); } }
+  @keyframes entra { from { opacity: 0; transform: translateY(16px); } }
+  @keyframes late { 40% { transform: scale(1.045); } }
+  @keyframes onda { from { opacity: .9; transform: scale(1); } to { opacity: 0; transform: scale(1.12, 1.6); } }
   @keyframes cruza { from { transform: translateX(-160%) skewX(-22deg); } to { transform: translateX(340%) skewX(-22deg); } }
 </style>
 </head>
@@ -104,7 +116,7 @@
 </div>
 <main>
   <h1 aria-label="El Ingeniero Picks"><span aria-hidden="true" style="--i:0">E</span><span aria-hidden="true" style="--i:1">l</span> <span aria-hidden="true" style="--i:3">I</span><span aria-hidden="true" style="--i:4">n</span><span aria-hidden="true" style="--i:5">g</span><span aria-hidden="true" style="--i:6">e</span><span aria-hidden="true" style="--i:7">n</span><span aria-hidden="true" style="--i:8">i</span><span aria-hidden="true" style="--i:9">e</span><span aria-hidden="true" style="--i:10">r</span><span aria-hidden="true" style="--i:11">o</span> <span aria-hidden="true" style="--i:13">P</span><span aria-hidden="true" style="--i:14">i</span><span aria-hidden="true" style="--i:15">c</span><span aria-hidden="true" style="--i:16">k</span><span aria-hidden="true" style="--i:17">s</span></h1>
-  <button class="perrito" type="button" aria-label="Cambiar la cara del perrito"><img src="perrito-1.webp" width="500" height="500" alt=""></button>
+  <button class="perrito" type="button" aria-label="Cambiar la cara del perrito"><img src="perrito-7.webp" width="500" height="500" alt=""></button>
   <section class="grupo">
     <span class="brillo"></span>
     <div><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><strong>Nuestro grupo de WhatsApp</strong></div>
@@ -122,16 +134,23 @@
 </main>
 <script>
   // El perrito guiña al entrar y cambia de cara al tocarlo.
-  const cara = document.querySelector('.perrito img'), CARAS = [1, 4, 2, 3, 5, 6];
+  const cara = document.querySelector('.perrito img'), CARAS = [7, 1, 4, 2, 3, 5, 6];
   let n = 0, tocado = false;
   const poner = i => { cara.src = `perrito-${i}.webp`; };
   addEventListener('load', async () => {
     const listas = CARAS.map(i => { const f = new Image(); f.src = `perrito-${i}.webp`; return f; });
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     await listas[2].decode().catch(() => {});
-    setTimeout(() => { if (!tocado) { poner(2); setTimeout(() => { if (!tocado) poner(1); }, 450); } }, 900);
+    setTimeout(() => { if (!tocado) { poner(2); setTimeout(() => { if (!tocado) poner(7); }, 450); } }, 1900);
   });
   document.querySelector('.perrito').onclick = () => { tocado = true; n = (n + 1) % CARAS.length; poner(CARAS[n]); };
+
+  // Golpe de luz en el botón al tocarlo.
+  const entrar = document.querySelector('.entrar');
+  entrar.addEventListener('pointerdown', () => {
+    const o = document.createElement('span'); o.className = 'onda'; o.setAttribute('aria-hidden', 'true');
+    entrar.append(o); setTimeout(() => o.remove(), 560);
+  });
 
   // Por si el navegador de TikTok no deja abrir WhatsApp.
   const boton = document.querySelector('.copiar'), enlace = document.querySelector('.entrar').href;
